@@ -1,0 +1,122 @@
+/*
+
+Objective:
+You will practice creating and combining boolean expressions
+to drive logic and outcomes in you program.
+
+Instructions:
+If you are not familiar with the concept of a text-based adventure game,
+let's set the scene...
+Example: "You wake up in a dark forest. There are two paths ahead of you:
+one leading to the mountains and one to a village.
+Your choices will determine your fate!"
+
+Define the Requirements: You must:
+  - Write conditional statements to handle player choices.
+  - Use boolean expressions to combine multiple conditions.
+  - Include at least one use of logical operators (&&, ||, !).
+
+Starter Code:
+  - Run the following command in your terminal to install the readline-sync module:
+    npm install readline-sync
+
+Paste the following code into your editor:
+
+*/
+
+const readline = require('readline-sync');
+
+const hasTorch = true;
+const hasMap = false;
+
+console.log("You see two paths: one leads to the mountains, the other to the village.");
+const choice = readline.question("Do you go to the 'mountains' or the 'village'?");
+
+if (choice === "mountains" && hasTorch) {
+  console.log("You safely navigate through the dark mountains.");
+} else if (choice === "mountains" && !hasTorch) {
+  console.log("It's too dark to proceed. You decide to turn back.");
+} else if (choice === "village" || hasMap) {
+  console.log("You find your way to the village.");
+} else {
+  console.log("You get lost and wander aimlessly.");
+}
+
+// Mountains Storyline:
+
+const withTorch = true;
+const befriend = true;
+
+console.log("As you crest the first foothill of the mountains, a Lion crosses your path!");
+const choice1m = readline.question("Do you try to 'scare' the Lion or do you run?");
+
+if (choice1m === "scare" && withTorch) {
+  console.log("You successfully scare off the Lion, and continue on your climb.");
+} else if (choice1m === "scare" && !withTorch) {
+  console.log("You fail to scare the Lion and get eaten.");
+} else if (choice1m === befriend) {
+  console.log("You successfully befriended the Lion. You've gained a new animal companion!");
+} else {
+  console.log("You get chased up a tree by the Lion.");
+}
+
+console.log("Night falls and you decide to rest in the safety of a tree. In the tree you find an eagle's nest with three eggs in it.";
+const choice 2m = readline.question ("Do you choose to 'eat' the eggs or 'sleep' with the eggs in the nest?");
+
+if (choice 2m === "eat") {
+  console.log("The mother eagle flys upon you, seeing her eggs destroyed, she picks you up and drops you into a deep crag.");
+} else if (choice 2m === "sleep") {
+  console.log("The mother eagle sees you as a friend to her young. You've gained a new animal companion!";
+} else {
+  console.log("You decide its better to sleep on the ground.");
+}
+
+console.log("You finally make it to the top of a mountain crest, the winds swirl around you, the dust in front of you reveals two objects: an 'orb' the size of your hand that seems to radiate stormlight inside, and a 'tooth' the length of your forearm that must have come from a dragon.");
+const choice 3m = readline.question("Do you choose to pickup the 'orb' or the 'tooth'?");
+
+if (choice 3m === "orb") {
+  console.log("You have chosen to walk the path of the Druid! The animals around you bow in respect."); 
+} else if (choice 3m === "tooth") { 
+  console.log("You have chosen to walk the path of the Dragon Sorcerer! The animals around you cower in fear.");
+} else { 
+  console.log("You admire the view and walk around the crest.");
+}
+
+// Village Storyline:
+
+const withCharm = true;
+const withMoney = true;
+
+console.log("When you arrive at the gates of the village, you are confronted by the 'Guard', who is in a very bad mood.");
+const choice1v = readline.question("Do you try to 'bribe' or 'flatter' the Guard?");
+
+if (choice1v === "bribe" && withMoney) { 
+  console.log("You successfully bribed the Guard and he chooses to treat you to a drink at the tavern.");
+} else if (choice 1v === "bribe" && !withMoney) {
+  console.log("The Guard doesn't like your tone. He slams the door on you.");
+} else if (choice 1v === "flatter" && withCharm) {
+  console.log("You successfully charmed the Guard and he chooses to treat you to a drink at the tavern.");
+} else if (choice 1v === "flatter" && !withCharm) {
+  console.log("The Guard doesn't like your tone. He slams the door on you.");
+} else {
+  console.log("The Guard doesn't like your tone. He slams the door on you.");
+}
+
+const = acceptSword = true
+
+console.log("At the tavern, you and the Guard become fast friends. He says the village has been having Gang problems and offers you a sword if you join the Guard. As he talks you see a Gang of rough characters approach you and suggest you take that sword and help them beat up the Guard.");
+const choice 2v = readline.question("Will you accept the sword and 'join the Guard' to defeat the Gang or 'join the Gang' and beat up the Guard?");
+
+if (choice2v === "join the Guard" && sword) {
+  console.log("The Guard bradnishes his sword and together you beat up the Gang members and drive them out of the tavern!");
+} else if (choice 2v === "join the Guard" && !acceptSword) {
+  console.log("You are unarmed! The Gang easily beats up you and the Guard.");
+} else if (choice 2v === "join the Gang" || acceptSword) {
+  console.log("You and the Gang members beat up the Guard. As he crawls out of the tavern, the Gang members accept you as one of their own.");
+} else {
+  console.log("The Guard and Gang members look at you quizzically. You aren't even sure what you said.");
+}
+
+
+
+*/
